@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Mamta's portfolio using HTML & CSS</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header id="header">
+      <nav>
+        <a href="#about-me">About me</a>
+        <a href="#projects">Services</a>
+        <a href="#contact">Contact me</a>
+      </nav>
+    </header>
+    <main>
+      <article id="about-me" class="design">
+        <div class="content about-me-content">
+          <div class="title">About me..</div>
+          <p>
+            Hi!<strong> I'm Mamta</strong>, a passionate web developer with a
+            knack for creating beautiful and functional websites. Welcome to my
+            portfolio!
+          </p>
+          <p>
+            “I’m a software developer who loves turning ideas into interactive
+            experiences. I focus on creating applications that feel effortless
+            to use and powerful behind the scenes. My work blends creativity
+            with engineering discipline—clean code, scalable architecture, and
+            thoughtful design—all aimed at delivering solutions that make an
+            impact.”
+          </p>
+          <strong class="display-block">My key skills are:</strong>
+          <div class="skills-wrapper">
+            <div class="skills-list">
+              <strong>Front end</strong>
+              <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>ReactJs</li>
+              </ul>
+            </div>
+            <div class="skills-list">
+              <strong>Backend</strong>
+              <ul>
+                <li>Java</li>
+                <li>Python</li>
+              </ul>
+            </div>
+            <div class="skills-list">
+              <strong>Other</strong>
+              <ul>
+                <li>C++</li>
+                <li>Agile Practice</li>
+                <li>Testing</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <figure class="image">
+          <img src="images/mamta.jpeg" alt="Mamta's photo" />
+          <figcaption class="figure-caption">
+            Web Developer | Designer | Creator>
+          </figcaption>
+        </figure>
+      </article>
+
+      <section id="projects" class="design">
+        <div class="content">
+          <div class="title">Projects..</div>
+          <div class="project-list">
+            <div>
+              <img src="images/quiz1.png" alt="project1" />
+
+              <h3>Project 1: online Quiz</h3>
+              <p>
+                This app is a simple quiz game built with React. This is a
+                single page app. First, the user sees an introduction screen to
+                start the quiz. When the quiz begins, the app gets all the
+                questions and answer options from a free online API, so
+                everything shown comes from the internet, not from anything
+                saved locally. Each quiz question is shown one at a time. The
+                user picks an answer, and then the app shows whether it was
+                right or wrong, along with the correct answer. After all the
+                questions are done, the user sees a summary screen showing each
+                question, what they chose, and what the correct answers were.
+              </p>
+              <p></p>
+              <div class="project-buttons">
+                <a
+                  href="https://github.com/mamtadhone/Quiz-react-hooks"
+                  target="_blank"
+                  ><button>View Code</button></a
+                >
+              </div>
+            </div>
+            <hr />
+            <div>
+              <img src="images/heatkal.png" alt="project2" />
+              <h3>Project 2: Heat Exchanger company website</h3>
+              <p>
+                This is the degital apperance of the heat exchanger product
+                provider company to describe their Services and product. This
+                also covers their contact info and information about their
+                management.
+              </p>
+              <div class="project-buttons">
+                <a
+                  href="https://github.com/mamtadhone/HeatKal.com"
+                  target="_blank"
+                  ><button>View Code</button></a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <details id="contact" class="design">
+        <summary class="title">Message me..</summary>
+        <div class="content">
+          <form class="contact-form">
+            <div class="form-elements">
+              <div>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+
+              <div>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+
+              <div>
+                <label for="mobile">Mobile Number:</label>
+                <input type="tel" id="mobile" name="mobile" required />
+              </div>
+
+              <div>
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date" required />
+              </div>
+
+              <div>
+                <label for="message">Message:</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  required
+                ></textarea>
+              </div>
+            </div>
+            <button type="submit">Send</button>
+          </form>
+          <section>
+            <h3>Find me on social media:</h3>
+            <div class="social-media">
+              <a href="https://www.facebook.com/mamta.dhone.98" target="_blank"
+                ><img src="images/fb.jpeg" alt="Facebook"
+              /></a>
+              <a
+                href="https://linkedin.com/in/mamta-dhone-19b383254 "
+                target="_blank"
+                ><img src="images/linkedin.jpeg" alt="LinkedIn"
+              /></a>
+              <a href="https://www.instagram.com/dhonemamta/" target="_blank"
+                ><img src="images/instagram.jpeg" alt="Instagram"
+              /></a>
+            </div>
+          </section>
+        </div>
+      </details>
+    </main>
+    <footer>
+      <p>&copy; 2025 Mamta's Portfolio. All rights reserved.</p>
+      <div class="back-to-top">
+        <a href="#header">back to top</a>
+      </div>
+    </footer>
+  </body>
+</html>
