@@ -11,9 +11,9 @@ body{
 }
 
 main{margin: 0 auto;
-    width: 90%;
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
+    width: 80%;
+    font-family: serif;
+    font-size: 19px;
 }
 
 header{
@@ -26,22 +26,23 @@ nav{
     padding: 22px 0;
     font-size: 20px;
     font-weight: bold;
-    text-align: center;
+    text-align:center;
+    width: 80%;
+    margin: 0 auto;
+}
+.nav-links{
+    text-align: right;
 }
 nav a{
     color: #eaf5ff;
     text-decoration: none;
-    margin: 0 20px 0 20px;
+    margin-left: 20px;
 }
 
 .design{
     padding: 65px 0 65px 0;
 }
 
-.content{
-    width: 90%;
-    margin: auto;
-}
 
 #about-me h1{
     margin: 20px 0 20px 0;
@@ -59,6 +60,7 @@ nav a{
     font-size: 15px;
     font-weight: bold;
     margin-top: 10px;
+    text-align: center;
 }
  
 .image div{
@@ -99,13 +101,6 @@ nav a{
     margin: auto;
 }
 
-summary{
-    width: 90%;
-    margin: auto;
-    text-align: left;
-    font-size: 25px;
-    font-weight: bold
-}
 
 form label{
     width:40%;
@@ -147,7 +142,7 @@ form button{
 .project-list img{
     width: 550px;
     height: 400px;
-    margin: 20px 20px 0 20px;
+    margin: 20px 0;
     border-radius: 5%;
     border: 2px solid black;
 }
@@ -158,7 +153,7 @@ form button{
 }
 
 footer{
-    background-color: #265d5d;
+    background-color: #2a6e6e;
     height: 70px;
     text-align: center;
 }
@@ -167,7 +162,7 @@ footer p{
     font-size: 16px;
     display: inline-block;
     width: 85%;
-    font-size: 16px;
+    font-size: 19px;
     text-align: center;
 }
 
@@ -177,6 +172,7 @@ footer p{
 .back-to-top a{
     text-decoration: none;
     color: black;
+    font-size: 19px;
 }
 
 .project-buttons button{
@@ -187,19 +183,20 @@ footer p{
     color: white;
     border-radius: 7%;
     display: inline-block;
-    margin: 30px 50px;
+    margin: 30px 0;
 }
 
 .about-me-content{
     display: inline-block;
-    width: 60%;
+    width: 70%;
     vertical-align: top;
     text-align: left;
     font-size: 19px;
 }
 
 .image{
-        display: inline-block;
+    margin-right: 0;
+    display: inline-block;
 
 }
 
@@ -215,4 +212,17 @@ footer p{
 
 .skills-wrapper{
     margin-top: 10px;
+}
+
+.form-elements{
+    margin-bottom: 40px;
+}
+
+.back-to-top button{
+     height: 35px;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: black;
+    color: white;
+    border-radius: 7%;
 }
