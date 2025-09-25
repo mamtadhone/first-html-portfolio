@@ -19,6 +19,8 @@ main{margin: 0 auto;
 header{
     background-color: #a57384;
     height: 70px;
+    position: sticky;
+    top: -55px;
 }
 
 nav{
@@ -37,6 +39,11 @@ nav a{
     color: #eaf5ff;
     text-decoration: none;
     margin-left: 20px;
+}
+
+nav a:hover{
+    color: black;
+    text-decoration: underline;
 }
 
 .design{
@@ -132,11 +139,22 @@ form button{
     margin: 0 auto;
 }
 
+form button:hover{
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
 .social-media img{
     width: 50px;
     height: 50px;
     margin: 20px 20px 0 20px;
     border-radius: 25%;
+}
+
+.social-media img:hover{
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
 }
 
 .project-list img{
@@ -145,6 +163,11 @@ form button{
     margin: 20px 0;
     border-radius: 5%;
     border: 2px solid black;
+}
+
+.project-list img:hover{
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
 }
 
 .project-list hr{
@@ -186,6 +209,12 @@ footer p{
     margin: 30px 0;
 }
 
+.project-buttons button:hover{
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}   
+
 .about-me-content{
     display: inline-block;
     width: 67%;
@@ -225,4 +254,10 @@ footer p{
     background-color: black;
     color: white;
     border-radius: 7%;
+}
+
+.back-to-top button:hover{
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+    cursor: pointer;
 }
